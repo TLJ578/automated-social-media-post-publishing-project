@@ -1,10 +1,8 @@
 {
   "default_voice": {
-    "id": "alloy",
-    "provider": "openai_tts",
-    "language": "zh-CN",
-    "speed": 1.0,
-    "description": "OpenAI TTS alloy 音色，中性沉稳"
+    "id": "avatar_audio",
+    "provider": "avatar_audio",
+    "description": "直接从 assets/avatar/ 视频文件中提取音轨，无需 TTS API"
   },
   "voices": [
     {

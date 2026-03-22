@@ -1,0 +1,19 @@
+{
+  "wechat_video": {
+    "resolution": "1080x1920",
+    "aspect_ratio": "9:16",
+    "fps": 30,
+    "max_duration_seconds": 180,
+    "cover_size": "1080x1350"
+  },
+  "wechat_mp": {
+    "cover_width": 900,
+    "cover_height": 383
+  },
+  "bilibili": {
+    "resolution": "1920x1080",
+    "aspect_ratio": "16:9",
+    "fps": 30,
+    "max_duration_seconds": 600
+  }
+}

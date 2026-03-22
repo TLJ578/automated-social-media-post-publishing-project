@@ -1,0 +1,22 @@
+{
+  "name": "media-platform",
+  "version": "1.0.0",
+  "description": "自媒体内容自动化生成平台",
+  "main": "orchestrator.js",
+  "scripts": {
+    "start": "node orchestrator.js",
+    "test": "jest"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.30.0",
+    "axios": "^1.7.0",
+    "dotenv": "^16.0.0",
+    "better-sqlite3": "^9.0.0",
+    "openai": "^4.67.0",
+    "rss-parser": "^3.13.0",
+    "youtube-transcript": "^1.2.1"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0"
+  }
+}
