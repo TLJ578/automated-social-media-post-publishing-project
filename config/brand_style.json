@@ -1,0 +1,39 @@
+{
+  "channel_name": "我的频道",
+  "slogan": "每天 5 分钟，读懂科技世界",
+
+  "compose_mode": "slideshow",
+  "_compose_mode_options": ["slideshow", "avatar"],
+
+  "image_style": "modern, clean, tech media, minimalist",
+  "color_palette": "deep blue, white, light gray",
+  "font": "思源黑体 / Source Han Sans",
+
+  "video": {
+    "resolution": "1920x1080",
+    "fps": 30,
+    "format": "mp4",
+    "max_duration_seconds": 600
+  },
+
+  "watermark": {
+    "enabled": false,
+    "text": "@我的频道",
+    "position": "bottom-right",
+    "opacity": 0.6
+  },
+
+  "subtitle": {
+    "enabled": true,
+    "font_size": 40,
+    "font_color": "#FFFFFF",
+    "bg_color": "#00000088",
+    "position": "bottom"
+  },
+
+  "cover": {
+    "width": 1920,
+    "height": 1080,
+    "title_max_chars": 20
+  }
+}

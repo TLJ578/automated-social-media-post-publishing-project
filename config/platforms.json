@@ -1,0 +1,56 @@
+{
+  "max_topics": 5,
+  "scout_sources": [
+    {
+      "name": "微博热搜",
+      "type": "weibo",
+      "api_url": "https://weibo.com/ajax/side/hotSearch",
+      "enabled": true
+    },
+    {
+      "name": "YouTube Trending",
+      "type": "youtube",
+      "api_url": "https://www.googleapis.com/youtube/v3/videos",
+      "region_code": "US",
+      "category_id": "0",
+      "enabled": true
+    },
+    {
+      "name": "Twitter / X Trending",
+      "type": "twitter",
+      "enabled": false,
+      "note": "需要 Twitter API v2 Bearer Token"
+    },
+    {
+      "name": "RSS 科技媒体",
+      "type": "rss",
+      "feeds": [
+        "https://www.36kr.com/feed",
+        "https://sspai.com/feed"
+      ],
+      "enabled": false
+    }
+  ],
+  "publish_targets": [
+    {
+      "name": "抖音",
+      "type": "douyin",
+      "enabled": false
+    },
+    {
+      "name": "B站",
+      "type": "bilibili",
+      "enabled": false
+    },
+    {
+      "name": "视频号",
+      "type": "wechat_channels",
+      "enabled": false
+    },
+    {
+      "name": "公众号",
+      "type": "wechat_mp",
+      "enabled": false
+    }
+  ]
+}

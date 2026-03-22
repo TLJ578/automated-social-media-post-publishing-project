@@ -1,0 +1,53 @@
+{
+  "default_voice": {
+    "id": "alloy",
+    "provider": "openai_tts",
+    "language": "zh-CN",
+    "speed": 1.0,
+    "description": "OpenAI TTS alloy 音色，中性沉稳"
+  },
+  "voices": [
+    {
+      "id": "alloy",
+      "provider": "openai_tts",
+      "language": "zh-CN",
+      "speed": 1.0,
+      "description": "中性，适合科技资讯"
+    },
+    {
+      "id": "nova",
+      "provider": "openai_tts",
+      "language": "zh-CN",
+      "speed": 1.05,
+      "description": "女声，活泼，适合生活类内容"
+    },
+    {
+      "id": "onyx",
+      "provider": "openai_tts",
+      "language": "zh-CN",
+      "speed": 0.95,
+      "description": "男声，低沉，适合深度分析"
+    },
+    {
+      "id": "zh-CN-XiaoxiaoNeural",
+      "provider": "azure_tts",
+      "language": "zh-CN",
+      "speed": 1.0,
+      "description": "Azure 晓晓，自然普通话女声"
+    },
+    {
+      "id": "zh-CN-YunxiNeural",
+      "provider": "azure_tts",
+      "language": "zh-CN",
+      "speed": 1.0,
+      "description": "Azure 云希，自然普通话男声"
+    },
+    {
+      "id": "21m00Tcm4TlvDq8ikWAM",
+      "provider": "elevenlabs",
+      "language": "zh-CN",
+      "speed": 1.0,
+      "description": "ElevenLabs Rachel（需配置 ElevenLabs API Key）"
+    }
+  ]
+}
